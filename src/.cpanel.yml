@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home2/tablesbi/public_html/
+    - /bin/cp -R /home2/tablesbi/repositories/tables_bi_website/dist/* $DEPLOYPATH
