@@ -5,7 +5,7 @@ import defaultAvatar from "../../asset/image/dummy-user-img.png";
 
 export const Testimonial = () => {
 	return (
-		<TestimonialWrapper>
+		<TestimonialWrapper id="testimonial">
 			<Stack className="section-heading">
 				<Stack className="heading-content">
 					<Stack className="heading-content-caption">

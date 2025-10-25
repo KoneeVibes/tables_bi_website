@@ -22,19 +22,27 @@ export const navLinks = [
 	},
 	{
 		name: "Features",
-		url: "/features",
+		url: "/#features",
 	},
 	{
 		name: "Pricing",
-		url: "/pricing",
+		url: "/#pricing",
 	},
+	// {
+	// 	name: "Our Team",
+	// 	url: "/team",
+	// },
 	{
-		name: "Our Team",
-		url: "/team",
+		name: "Reviews",
+		url: "/#testimonial",
 	},
+	// {
+	// 	name: "Demo",
+	// 	url: "/demo",
+	// },
 	{
-		name: "Demo",
-		url: "/demo",
+		name: "FAQ",
+		url: "/#faq",
 	},
 ];
 
@@ -51,11 +59,11 @@ export const footerReferences = [
 		items: [
 			{
 				title: "Features",
-				url: "",
+				url: "#",
 			},
 			{
 				title: "FAQ",
-				url: "",
+				url: "#",
 			},
 		],
 	},
@@ -64,11 +72,11 @@ export const footerReferences = [
 		items: [
 			{
 				title: "Privacy Policy",
-				url: "",
+				url: "#",
 			},
 			{
 				title: "Terms & Conditions",
-				url: "",
+				url: "#",
 			},
 		],
 	},
@@ -77,32 +85,32 @@ export const footerReferences = [
 		items: [
 			{
 				title: "Database Exploration",
-				url: "",
+				url: "#",
 			},
 			{
 				title: "Visual Query Builder",
-				url: "",
+				url: "#",
 			},
 			{
 				title: "Aggregations & Filtering",
-				url: "",
+				url: "#",
 			},
 			{
 				title: "Joins & Relationships",
-				url: "",
+				url: "#",
 			},
 			{
 				title: "Data Export & Sharing",
-				url: "",
+				url: "#",
 			},
 		],
 	},
 ];
 
 export const otherFooterItems = [
-	"3B, Raymond Njoku Street, Ikoyi, Lagos, Nigeria.",
+	"1B Roundhill Crescent, Brighton and Hove, UK",
 	"contact@tablesbi.com",
-	"+234 809 456 7890",
+	"+447350169233",
 ];
 
 export const supportedDataSources = [

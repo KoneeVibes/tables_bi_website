@@ -40,7 +40,7 @@ export const FAQ = () => {
 		});
 	}, []);
 	return (
-		<FAQWrapper>
+		<FAQWrapper id="faq">
 			<Stack className="section-heading">
 				<Stack className="heading-content">
 					<Stack className="heading-content-caption">

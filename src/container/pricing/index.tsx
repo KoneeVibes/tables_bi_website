@@ -5,6 +5,8 @@ import checkIcon from "../../asset/icon/check-icon.svg";
 import { BaseButton } from "../../component/button/styled";
 
 export const Pricing = () => {
+	const APP_URL = import.meta.env.VITE_APPLICATION_URL;
+
 	const handleNavigateToPricing = (
 		e: React.MouseEvent<HTMLButtonElement, MouseEvent>,
 		planId: string
@@ -14,6 +16,7 @@ export const Pricing = () => {
 			case "Basic Plan":
 			case "Pro Plan":
 			case "Enterprise Plan":
+				window.open(APP_URL, "_self");
 				break;
 			default:
 				break;
@@ -21,7 +24,7 @@ export const Pricing = () => {
 		return;
 	};
 	return (
-		<PricingWrapper>
+		<PricingWrapper id="pricing">
 			<Stack className="section-heading">
 				<Stack className="heading-content">
 					<Stack className="heading-content-caption">

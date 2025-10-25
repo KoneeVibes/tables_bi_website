@@ -13,6 +13,8 @@ import MenuIcon from "@mui/icons-material/Menu";
 export const Navigation: React.FC<NavigationPropsType> = ({
 	theme = "dark",
 }) => {
+	const APP_URL = import.meta.env.VITE_APPLICATION_URL;
+
 	const navigate = useNavigate();
 	const { openMenu, setOpenMenu } = useContext(AppContext);
 
@@ -28,10 +30,10 @@ export const Navigation: React.FC<NavigationPropsType> = ({
 		e.stopPropagation();
 		switch (url) {
 			case "/signin":
-				navigate(url);
+				window.open(APP_URL, "_self");
 				break;
 			case "/signup":
-				navigate(url);
+				window.open(`${APP_URL}${url}`, "_self");
 				break;
 			default:
 				break;

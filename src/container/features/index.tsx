@@ -5,7 +5,7 @@ import { otherFeatures, supportedDataSources } from "../../config";
 
 export const Features = () => {
 	return (
-		<FeaturesWrapper>
+		<FeaturesWrapper id="features">
 			<Stack className="section-heading">
 				<Stack className="heading-content">
 					<Stack className="heading-content-caption">

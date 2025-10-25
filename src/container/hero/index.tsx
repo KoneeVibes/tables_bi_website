@@ -5,6 +5,8 @@ import snapshot from "../../asset/image/connection-snapshot.png";
 import { BaseButton } from "../../component/button/styled";
 
 export const Hero = () => {
+	const APP_URL = import.meta.env.VITE_APPLICATION_URL;
+
 	const handleCallToActionClick = (
 		e: React.MouseEvent<HTMLButtonElement, MouseEvent>,
 		action: string
@@ -12,7 +14,12 @@ export const Hero = () => {
 		e.stopPropagation();
 		switch (action) {
 			case "get-started":
+				window.open(APP_URL, "_self");
+				break;
 			case "book-demo":
+				document
+					.getElementById("pricing")
+					?.scrollIntoView({ behavior: "smooth" });
 				break;
 			default:
 				break;
@@ -148,7 +155,7 @@ export const Hero = () => {
 									color={"inherit"}
 									textTransform={"inherit"}
 								>
-									Book a Demo
+									See pricing
 								</Typography>
 							</BaseButton>
 						</Box>
