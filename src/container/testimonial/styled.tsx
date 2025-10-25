@@ -5,6 +5,7 @@ export const TestimonialWrapper = styled(Stack)(({ theme }) => {
 		overflow: "hidden",
 		gap: "calc(var(--flex-gap))",
 		padding: "calc(var(--basic-padding))",
+		paddingBottom: "calc(var(--basic-padding) * 1.5)",
 		background: "var(--shiny-black-color)",
 		"& .section-heading": {
 			gap: "calc(var(--flex-gap)/2)",
@@ -27,13 +28,17 @@ export const TestimonialWrapper = styled(Stack)(({ theme }) => {
 		"& .testimony-item": {
 			borderRadius: "15px",
 			backgroundColor: "var(--light-color)",
-			gap: "calc(var(--flex-gap))",
 			height: "-webkit-fill-available",
-			padding: "calc(var(--basic-padding))",
 			justifyContent: "space-between",
+			overflow: "hidden",
 			"& .customer-detail": {
 				gap: "calc(var(--flex-gap)/4)",
 				flexDirection: "column-reverse",
+				backgroundColor: "var(--customer-detail-bg)",
+				padding: "calc(var(--basic-padding)/2) calc(var(--basic-padding))",
+			},
+			"& .customer-testimony": {
+				padding: "calc(var(--basic-padding))",
 			},
 		},
 		[theme.breakpoints.up("miniTablet")]: {
@@ -53,9 +58,11 @@ export const TestimonialWrapper = styled(Stack)(({ theme }) => {
 		},
 		[theme.breakpoints.up("desktop")]: {
 			padding: "calc(var(--basic-padding)) calc(var(--basic-padding) * 2)",
+			paddingBottom: "calc(var(--basic-padding) * 1.5)",
 		},
 		[theme.breakpoints.up("xl")]: {
 			padding: "calc(var(--basic-padding)) calc(var(--basic-padding) * 3.75)",
+			paddingBottom: "calc(var(--basic-padding) * 1.5)",
 		},
 	};
 });

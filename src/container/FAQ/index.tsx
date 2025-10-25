@@ -84,7 +84,8 @@ export const FAQ = () => {
 						textAlign={"center"}
 					>
 						Find answers to common questions about TablesBI. For additional
-						support, check our Help Center or submit your question directly.
+						support, send a mail to our contact address to submit your question
+						directly.
 					</Typography>
 				</Box>
 			</Stack>

@@ -1,7 +1,7 @@
 import { Box, Grid, Stack, Typography } from "@mui/material";
 import { TestimonialWrapper } from "./styled";
 import { testimonies } from "../../config";
-import defaultAvatar from "../../asset/image/dummy-user-img.png";
+// import defaultAvatar from "../../asset/image/dummy-user-img.png";
 
 export const Testimonial = () => {
 	return (
@@ -60,7 +60,7 @@ export const Testimonial = () => {
 						return (
 							<Grid key={index} size={{ mobile: 12, tablet: 6, laptop: 4 }}>
 								<Stack className="testimony-item">
-									<Box>
+									<Box component={"div"} className="customer-testimony">
 										<Typography
 											variant="body1"
 											fontFamily={"Inter"}
@@ -102,9 +102,9 @@ export const Testimonial = () => {
 												</Typography>
 											</Box>
 										</Stack>
-										<Box overflow={"hidden"}>
+										{/* <Box overflow={"hidden"}>
 											<img src={defaultAvatar} alt={"check icon"} />
-										</Box>
+										</Box> */}
 									</Stack>
 								</Stack>
 							</Grid>

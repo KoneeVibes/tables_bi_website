@@ -47,10 +47,10 @@ export const navLinks = [
 ];
 
 export const socialMediaIcons = [
-	{ name: "Twitter Icon", icon: twitterIcon, url: "" },
-	{ name: "Instagram Icon", icon: instagramIcon, url: "" },
-	{ name: "LinkedIn Icon", icon: linkedinIcon, url: "" },
-	{ name: "Facebook Icon", icon: facebookIcon, url: "" },
+	{ name: "Twitter Icon", icon: twitterIcon, url: "#" },
+	{ name: "Instagram Icon", icon: instagramIcon, url: "#" },
+	{ name: "LinkedIn Icon", icon: linkedinIcon, url: "#" },
+	{ name: "Facebook Icon", icon: facebookIcon, url: "#" },
 ];
 
 export const footerReferences = [
@@ -230,15 +230,15 @@ export const testimonies = [
 	},
 	{
 		message:
-			"TablesBI has completely changed how I interact with our data. I can filter, join, and analyze key metrics in seconds — no developer needed!",
-		customer: "Janet Ojo",
-		jobTitle: "Product Manager, Retail Startup",
+			"Before TablesBI, getting insights from our sales reports used to take forever. Now I can visualize trends and share dashboards instantly — it’s like having a full analytics team in one tool.",
+		customer: "Chinedu Okafor",
+		jobTitle: "Sales Lead, FMCG Company",
 	},
 	{
 		message:
-			"TablesBI has completely changed how I interact with our data. I can filter, join, and analyze key metrics in seconds — no developer needed!",
-		customer: "Janet Ojo",
-		jobTitle: "Product Manager, Retail Startup",
+			"TablesBI has simplified our reporting process. I can connect multiple data sources, create summaries, and make informed decisions without waiting on IT support.",
+		customer: "Amara Nwosu",
+		jobTitle: "Operations Analyst, Fintech Startup",
 	},
 ];
 
@@ -246,22 +246,26 @@ export const qanda = [
 	{
 		question: "1. What is TablesBI, and how does it work?",
 		answer:
-			"TablesBI is a no-code business intelligence tool that connects directly to your relational databases. It auto-detects your tables and relationships, allowing you to explore, filter, and analyze data without writing any SQL",
+			"TablesBI is a no-code business intelligence tool that connects directly to your relational databases. It auto-detects your tables and relationships, allowing you to explore, filter, and analyze data without writing any SQL.",
 	},
 	{
 		question: "2. Does TablesBI support database joins?",
-		answer: "",
+		answer:
+			"Yes. TablesBI automatically detects relationships between your tables, allowing you to perform joins seamlessly across multiple datasets without needing SQL knowledge.",
 	},
 	{
 		question: "3. Can non-technical users operate TablesBI?",
-		answer: "",
+		answer:
+			"Yes. TablesBI is designed for everyone — you can filter, visualize, and analyze your data through an intuitive form interface without any technical background.",
 	},
 	{
 		question: "4. What export formats does TablesBI support?",
-		answer: "",
+		answer:
+			"Yes. You can export your reports and visualizations in multiple formats such as CSV, Excel, and PDF for easy sharing and offline access.",
 	},
 	{
 		question: "5. Is my data secure with TablesBI?",
-		answer: "",
+		answer:
+			"Yes. TablesBI ensures secure, read-only access and does not retain copies of your data. We prioritize your data's security.",
 	},
 ];

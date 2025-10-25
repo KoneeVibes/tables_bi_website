@@ -104,7 +104,7 @@ export const Pricing = () => {
 												Seats: {plan.seats}
 											</Typography>
 										</Box>
-										<Box>
+										{/* <Box>
 											<Typography
 												variant="body1"
 												fontFamily={"Inter"}
@@ -138,7 +138,7 @@ export const Pricing = () => {
 													{plan.period}
 												</Typography>
 											</Typography>
-										</Box>
+										</Box> */}
 										<Stack className="plan-benefits">
 											{plan.benefits.map((benefit, index) => {
 												return (
