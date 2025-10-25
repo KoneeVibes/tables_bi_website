@@ -9,8 +9,10 @@ export const FAQWrapper = styled(Stack)(({ theme }) => {
 			gap: "calc(var(--flex-gap)/2)",
 		},
 		"& .section-body": {
+			maxWidth: "47.5rem",
 			borderRadius: "15px",
 			gap: "calc(var(--flex-gap)/4)",
+			width: "-webkit-fill-available",
 			padding: "calc(var(--basic-padding))",
 			backgroundColor: "var(--section-caption-bg)",
 		},
@@ -28,20 +30,21 @@ export const FAQWrapper = styled(Stack)(({ theme }) => {
 		},
 		"& .qanda-item": {
 			borderRadius: "15px",
-			padding: "calc(var(--basic-padding))",
 			backgroundColor: "var(--light-color)",
+			overflow: "hidden",
+			"& .toggle-button": {
+				padding: "calc(var(--basic-padding)/4)",
+				backgroundColor: "var(--section-caption-bg)",
+			},
 			"& .toggle-open-icon": {
 				display: "none",
+				color: "var(--dark-color)",
 			},
 			"& .toggle-open-icon.show": {
 				display: "block",
-				color: "var(--dark-color)",
 			},
 			"& .toggle-close-icon": {
-				color: "#FFFFFF",
-				border: "1px solid #FFFFFF14",
-				borderRadius: "100%",
-				padding: "0.5rem",
+				color: "var(--dark-color)",
 			},
 			"& .toggle-close-icon.hide": {
 				display: "none",
@@ -52,6 +55,15 @@ export const FAQWrapper = styled(Stack)(({ theme }) => {
 			alignItems: "center",
 			justifyContent: "space-between",
 			overflow: "hidden",
+			padding: "calc(var(--basic-padding))",
+		},
+		"& .faq-answer-box": {
+			display: "none",
+			padding: "var(--basic-padding)",
+			paddingTop: 0,
+		},
+		"& .faq-answer-box.show": {
+			display: "block",
 		},
 		[theme.breakpoints.up("tablet")]: {
 			alignItems: "center",

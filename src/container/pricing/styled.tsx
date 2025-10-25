@@ -30,7 +30,7 @@ export const PricingWrapper = styled(Stack)(({ theme }) => {
 			borderRadius: "15px",
 			backgroundColor: "var(--light-color)",
 			gap: "calc(var(--flex-gap))",
-			height: "-webkit-fill-available",
+			height: "stretch",
 			padding: "calc(var(--basic-padding))",
 			justifyContent: "space-between",
 			cursor: "pointer",

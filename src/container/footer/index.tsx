@@ -107,7 +107,22 @@ export const Footer = () => {
 					</Stack>
 				</Stack>
 			</Stack>
-			<Stack className="bottom-layer"></Stack>
+			<Stack className="bottom-layer">
+				<Box>
+					<Typography
+						variant="caption"
+						fontFamily={"Inter"}
+						fontWeight={400}
+						fontSize={{ mobile: 14 }}
+						lineHeight={"normal"}
+						display={"inline-block"}
+						whiteSpace={"normal"}
+						color={"var(--light-color)"}
+					>
+						© 2025 TablesBI. All rights reserved.
+					</Typography>
+				</Box>
+			</Stack>
 		</FooterWrapper>
 	);
 };

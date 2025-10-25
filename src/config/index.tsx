@@ -25,7 +25,7 @@ export const navLinks = [
 		url: "/#features",
 	},
 	{
-		name: "Pricing",
+		name: "Plans",
 		url: "/#pricing",
 	},
 	// {
@@ -109,7 +109,7 @@ export const footerReferences = [
 
 export const otherFooterItems = [
 	"1B Roundhill Crescent, Brighton and Hove, UK",
-	"contact@tablesbi.com",
+	"info@tablesbi.com",
 	"+447350169233",
 ];
 

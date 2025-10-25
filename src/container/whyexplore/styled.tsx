@@ -24,7 +24,7 @@ export const WhyExploreWrapper = styled(Stack)(({ theme }) => {
 			borderRadius: "15px",
 			border: "1px solid var(--form-label-border-color)",
 			gap: "calc(var(--flex-gap))",
-			height: "-webkit-fill-available",
+			height: "stretch",
 			padding: "calc(var(--basic-padding))",
 			justifyContent: "space-between",
 			"& .icon-box": {

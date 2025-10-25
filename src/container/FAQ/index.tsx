@@ -1,6 +1,6 @@
 import { Box, IconButton, Stack, Typography } from "@mui/material";
 import { FAQWrapper } from "./styled";
-import { ArrowDownward, ArrowUpward } from "@mui/icons-material";
+import { KeyboardArrowDown, KeyboardArrowUp } from "@mui/icons-material";
 import { qanda } from "../../config";
 import { useEffect } from "react";
 
@@ -92,26 +92,39 @@ export const FAQ = () => {
 			<Stack className="section-body">
 				{qanda.map((entry, index) => {
 					return (
-						<Box key={index} component={"div"} className="qanda-item">
+						<Stack key={index} className="qanda-item">
 							<Stack
 								direction={{ mobile: "row" }}
 								className="faq-question-stack"
 							>
-								<Typography
-									variant="subtitle1"
-									fontFamily={"Inter"}
-									fontWeight={500}
-									fontSize={{ mobile: 16 }}
-									lineHeight={"normal"}
-									whiteSpace={"normal"}
-									color="var(--form-header-color)"
-								>
-									{entry.question}
-								</Typography>
-								<IconButton className="toggle-button">
-									<ArrowUpward className="toggle-open-icon" />
-									<ArrowDownward className="toggle-close-icon" />
-								</IconButton>
+								<Box overflow={"hidden"}>
+									<Typography
+										variant="subtitle1"
+										fontFamily={"Inter"}
+										fontWeight={500}
+										fontSize={{ mobile: 16 }}
+										lineHeight={"normal"}
+										whiteSpace={"normal"}
+										color="var(--form-header-color)"
+										sx={{
+											WebkitLineClamp: 2,
+											display: "-webkit-box",
+											WebkitBoxOrient: "vertical",
+										}}
+									>
+										{entry.question}
+									</Typography>
+								</Box>
+								<Box flexShrink={0}>
+									<IconButton
+										size="large"
+										aria-label="menu"
+										className="toggle-button"
+									>
+										<KeyboardArrowUp className="toggle-open-icon" />
+										<KeyboardArrowDown className="toggle-close-icon" />
+									</IconButton>
+								</Box>
 							</Stack>
 							<Box className="faq-answer-box">
 								<Typography
@@ -126,7 +139,7 @@ export const FAQ = () => {
 									{entry.answer}
 								</Typography>
 							</Box>
-						</Box>
+						</Stack>
 					);
 				})}
 			</Stack>

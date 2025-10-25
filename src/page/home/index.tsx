@@ -1,6 +1,7 @@
 import { FAQ } from "../../container/FAQ";
 import { Features } from "../../container/features";
 import { Hero } from "../../container/hero";
+import { Insights } from "../../container/insights";
 import { Pricing } from "../../container/pricing";
 import { Testimonial } from "../../container/testimonial";
 import { WhyExplore } from "../../container/whyexplore";
@@ -17,6 +18,7 @@ export const Home = () => {
 				<Pricing />
 				<Testimonial />
 				<FAQ />
+				<Insights />
 			</HomeWrapper>
 		</AppLayout>
 	);

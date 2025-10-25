@@ -35,7 +35,7 @@ export const NavigationWrapper = styled(Stack)<{ variant: "light" | "dark" }>(
 					variant === "dark"
 						? "var(--shiny-black-color)"
 						: "var(--light-color)",
-				height: "-webkit-fill-available",
+				height: "stretch",
 				zIndex: 10,
 			},
 			"& a": {

@@ -28,7 +28,7 @@ export const TestimonialWrapper = styled(Stack)(({ theme }) => {
 		"& .testimony-item": {
 			borderRadius: "15px",
 			backgroundColor: "var(--light-color)",
-			height: "-webkit-fill-available",
+			height: "stretch",
 			justifyContent: "space-between",
 			overflow: "hidden",
 			"& .customer-detail": {

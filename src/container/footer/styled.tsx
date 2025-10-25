@@ -2,6 +2,7 @@ import { Stack, styled } from "@mui/material";
 
 export const FooterWrapper = styled(Stack)(({ theme }) => {
 	return {
+		gap: "calc(var(--flex-gap))",
 		background: "var(--shiny-black-color)",
 		padding: "calc(var(--basic-padding))",
 		"& .favicon-box": {
@@ -52,6 +53,9 @@ export const FooterWrapper = styled(Stack)(({ theme }) => {
 						alignItems: "inherit",
 					},
 				},
+			},
+			"& .bottom-layer": {
+				alignItems: "center",
 			},
 		},
 		[theme.breakpoints.up("desktop")]: {

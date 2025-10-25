@@ -45,7 +45,7 @@ export const FeaturesWrapper = styled(Stack)(({ theme }) => {
 		"& .other-feature-item": {
 			borderRadius: "15px",
 			gap: "calc(var(--flex-gap))",
-			height: "-webkit-fill-available",
+			height: "stretch",
 			background: "var(--feature-grid-bg)",
 			padding: "calc(var(--basic-padding))",
 			justifyContent: "space-between",

@@ -155,7 +155,7 @@ export const Hero = () => {
 									color={"inherit"}
 									textTransform={"inherit"}
 								>
-									See pricing
+									See plans
 								</Typography>
 							</BaseButton>
 						</Box>
