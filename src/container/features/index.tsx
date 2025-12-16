@@ -104,7 +104,11 @@ export const Features = () => {
 				<Grid container component={"div"} spacing={"calc(var(--flex-gap)/4)"}>
 					{otherFeatures.map((feature, index) => {
 						return (
-							<Grid key={index} size={{ mobile: 12, miniTablet: 6, tablet: 4 }}>
+							<Grid
+								key={index}
+								sx={{ display: "flex" }}
+								size={{ mobile: 12, miniTablet: 6, tablet: 4 }}
+							>
 								<Stack key={index} className="other-feature-item">
 									<Box>
 										<Typography

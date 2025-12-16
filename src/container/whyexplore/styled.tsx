@@ -21,10 +21,13 @@ export const WhyExploreWrapper = styled(Stack)(({ theme }) => {
 			},
 		},
 		"& .reason-item": {
+			display: "flex",
+			flexDirection: "column",
+			flex: 1,
+			overflow: "hidden",
 			borderRadius: "15px",
 			border: "1px solid var(--form-label-border-color)",
 			gap: "calc(var(--flex-gap))",
-			height: "stretch",
 			padding: "calc(var(--basic-padding))",
 			justifyContent: "space-between",
 			"& .icon-box": {

@@ -62,7 +62,11 @@ export const Pricing = () => {
 				<Grid container component={"div"} spacing={"calc(var(--flex-gap)/2)"}>
 					{plans.map((plan, index) => {
 						return (
-							<Grid key={index} size={{ mobile: 12, laptop: 6, xl: 4 }}>
+							<Grid
+								key={index}
+								sx={{ display: "flex" }}
+								size={{ mobile: 12, laptop: 6, xl: 4 }}
+							>
 								<Stack className="plan-item">
 									<Stack gap={"calc(var(--flex-gap)/2)"} overflow={"hidden"}>
 										<Box>

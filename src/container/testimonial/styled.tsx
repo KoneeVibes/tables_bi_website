@@ -26,11 +26,13 @@ export const TestimonialWrapper = styled(Stack)(({ theme }) => {
 			},
 		},
 		"& .testimony-item": {
+			display: "flex",
+			flexDirection: "column",
+			flex: 1,
+			overflow: "hidden",
 			borderRadius: "15px",
 			backgroundColor: "var(--light-color)",
-			height: "stretch",
 			justifyContent: "space-between",
-			overflow: "hidden",
 			"& .customer-detail": {
 				gap: "calc(var(--flex-gap)/4)",
 				flexDirection: "column-reverse",

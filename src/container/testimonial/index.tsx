@@ -58,7 +58,11 @@ export const Testimonial = () => {
 				<Grid container component={"div"} spacing={"calc(var(--flex-gap)/2)"}>
 					{testimonies.map((testimony, index) => {
 						return (
-							<Grid key={index} size={{ mobile: 12, tablet: 6, laptop: 4 }}>
+							<Grid
+								key={index}
+								sx={{ display: "flex" }}
+								size={{ mobile: 12, tablet: 6, laptop: 4 }}
+							>
 								<Stack className="testimony-item">
 									<Box component={"div"} className="customer-testimony">
 										<Typography

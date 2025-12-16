@@ -60,7 +60,11 @@ export const WhyExplore = () => {
 			>
 				{reasonsToExplore.map((reason, index) => {
 					return (
-						<Grid key={index} size={{ mobile: 12, miniTablet: 6, tablet: 4 }}>
+						<Grid
+							key={index}
+							sx={{ display: "flex" }}
+							size={{ mobile: 12, miniTablet: 6, tablet: 4 }}
+						>
 							<Stack key={index} className="reason-item">
 								<Box component={"div"} className="icon-box">
 									<img src={reason.icon} alt={reason.title} />
